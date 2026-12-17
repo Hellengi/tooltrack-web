@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "toolId": 2,
+    "employeeId": 1,
+    "issuedAt": "2026-12-14",
+    "dueDate": "2026-12-18",
+    "returnedAt": null
+  },
+  {
+    "id": 2,
+    "toolId": 4,
+    "employeeId": 3,
+    "issuedAt": "2026-12-15",
+    "dueDate": "2026-12-16",
+    "returnedAt": null
+  },
+  {
+    "id": 3,
+    "toolId": 7,
+    "employeeId": 2,
+    "issuedAt": "2026-12-16",
+    "dueDate": "2026-12-23",
+    "returnedAt": null
+  },
+  {
+    "id": 4,
+    "toolId": 11,
+    "employeeId": 4,
+    "issuedAt": "2026-12-10",
+    "dueDate": "2026-12-17",
+    "returnedAt": null
+  },
+  {
+    "id": 5,
+    "toolId": 13,
+    "employeeId": 7,
+    "issuedAt": "2026-12-16",
+    "dueDate": "2026-12-21",
+    "returnedAt": null
+  },
+  {
+    "id": 6,
+    "toolId": 18,
+    "employeeId": 6,
+    "issuedAt": "2026-12-11",
+    "dueDate": "2026-12-15",
+    "returnedAt": null
+  },
+  {
+    "id": 8,
+    "toolId": 8,
+    "employeeId": 2,
+    "issuedAt": "2026-12-08",
+    "dueDate": "2026-12-12",
+    "returnedAt": "2026-12-11"
+  },
+  {
+    "id": 9,
+    "toolId": 15,
+    "employeeId": 6,
+    "issuedAt": "2026-12-09",
+    "dueDate": "2026-12-10",
+    "returnedAt": "2026-12-10"
+  }
+]

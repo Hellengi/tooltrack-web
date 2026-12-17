@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "inv": "ИН-1007",
+    "name": "Сверло спиральное Р6М5 Ø8 мм",
+    "category": "cut",
+    "categoryName": "Режущий",
+    "location": "Кладовая 1, ячейка A-03",
+    "status": "available"
+  },
+  {
+    "id": 2,
+    "inv": "ИН-1014",
+    "name": "Фреза концевая твердосплавная Ø12 мм",
+    "category": "cut",
+    "categoryName": "Режущий",
+    "location": "Кладовая 1, ячейка A-07",
+    "status": "issued"
+  },
+  {
+    "id": 3,
+    "inv": "ИН-1021",
+    "name": "Метчик машинный М10×1,5",
+    "category": "cut",
+    "categoryName": "Режущий",
+    "location": "Кладовая 1, ячейка A-11",
+    "status": "available"
+  },
+  {
+    "id": 4,
+    "inv": "ИН-1028",
+    "name": "Резец токарный проходной Т15К6",
+    "category": "cut",
+    "categoryName": "Режущий",
+    "location": "Кладовая 1, ячейка A-14",
+    "status": "issued"
+  },
+  {
+    "id": 5,
+    "inv": "ИН-1035",
+    "name": "Развёртка машинная Ø16 H7",
+    "category": "cut",
+    "categoryName": "Режущий",
+    "location": "Кладовая 1, ячейка A-18",
+    "status": "available"
+  },
+  {
+    "id": 6,
+    "inv": "ИН-1042",
+    "name": "Пластина сменная CNMG 120408",
+    "category": "cut",
+    "categoryName": "Режущий",
+    "location": "Кладовая 1, ячейка A-21",
+    "status": "available"
+  },
+  {
+    "id": 7,
+    "inv": "ИН-1049",
+    "name": "Штангенциркуль ШЦ-I-150-0,05",
+    "category": "meas",
+    "categoryName": "Измерительный",
+    "location": "Кладовая 2, шкаф 1",
+    "status": "issued",
+    "calibrationDue": "2027-03-15"
+  },
+  {
+    "id": 8,
+    "inv": "ИН-1056",
+    "name": "Микрометр МК-25 0,01",
+    "category": "meas",
+    "categoryName": "Измерительный",
+    "location": "Кладовая 2, шкаф 1",
+    "status": "available",
+    "calibrationDue": "2027-01-20"
+  },
+  {
+    "id": 9,
+    "inv": "ИН-1063",
+    "name": "Индикатор часового типа ИЧ-10",
+    "category": "meas",
+    "categoryName": "Измерительный",
+    "location": "Кладовая 2, шкаф 2",
+    "status": "calibration",
+    "calibrationDue": "2026-12-28"
+  },
+  {
+    "id": 10,
+    "inv": "ИН-1070",
+    "name": "Нутромер индикаторный НИ 18-50",
+    "category": "meas",
+    "categoryName": "Измерительный",
+    "location": "Кладовая 2, шкаф 2",
+    "status": "available",
+    "calibrationDue": "2027-05-02"
+  },
+  {
+    "id": 11,
+    "inv": "ИН-1077",
+    "name": "Калибр-пробка М12×1,75 6H",
+    "category": "meas",
+    "categoryName": "Измерительный",
+    "location": "Кладовая 2, шкаф 3",
+    "status": "issued",
+    "calibrationDue": "2027-02-10"
+  },
+  {
+    "id": 12,
+    "inv": "ИН-1084",
+    "name": "Угломер с нониусом УН 0-320°",
+    "category": "meas",
+    "categoryName": "Измерительный",
+    "location": "Кладовая 2, шкаф 3",
+    "status": "available",
+    "calibrationDue": "2027-06-30"
+  },
+  {
+    "id": 13,
+    "inv": "ИН-1091",
+    "name": "Дрель-шуруповёрт аккумуляторная 18 В",
+    "category": "power",
+    "categoryName": "Электроинструмент",
+    "location": "Кладовая 3, стеллаж 1",
+    "status": "issued"
+  },
+  {
+    "id": 14,
+    "inv": "ИН-1098",
+    "name": "Угловая шлифмашина 125 мм",
+    "category": "power",
+    "categoryName": "Электроинструмент",
+    "location": "Кладовая 3, стеллаж 1",
+    "status": "repair"
+  },
+  {
+    "id": 15,
+    "inv": "ИН-1105",
+    "name": "Перфоратор SDS-plus 800 Вт",
+    "category": "power",
+    "categoryName": "Электроинструмент",
+    "location": "Кладовая 3, стеллаж 2",
+    "status": "available"
+  },
+  {
+    "id": 16,
+    "inv": "ИН-1112",
+    "name": "Гайковёрт пневматический 1/2\"",
+    "category": "power",
+    "categoryName": "Электроинструмент",
+    "location": "Кладовая 3, стеллаж 2",
+    "status": "available"
+  },
+  {
+    "id": 17,
+    "inv": "ИН-1119",
+    "name": "Паяльная станция 60 Вт",
+    "category": "power",
+    "categoryName": "Электроинструмент",
+    "location": "Кладовая 3, стеллаж 3",
+    "status": "available"
+  },
+  {
+    "id": 18,
+    "inv": "ИН-1126",
+    "name": "Ключ динамометрический 20–100 Н·м",
+    "category": "hand",
+    "categoryName": "Слесарный",
+    "location": "Кладовая 1, ячейка B-02",
+    "status": "issued"
+  },
+  {
+    "id": 19,
+    "inv": "ИН-1133",
+    "name": "Набор торцевых головок 1/2\" (24 шт.)",
+    "category": "hand",
+    "categoryName": "Слесарный",
+    "location": "Кладовая 1, ячейка B-05",
+    "status": "available"
+  },
+  {
+    "id": 20,
+    "inv": "ИН-1140",
+    "name": "Тиски слесарные 125 мм",
+    "category": "hand",
+    "categoryName": "Слесарный",
+    "location": "Кладовая 1, ячейка B-09",
+    "status": "available"
+  },
+  {
+    "id": 21,
+    "inv": "ИН-1147",
+    "name": "Съёмник подшипников трёхзахватный",
+    "category": "hand",
+    "categoryName": "Слесарный",
+    "location": "Кладовая 1, ячейка B-12",
+    "status": "available"
+  },
+  {
+    "id": 22,
+    "inv": "ИН-1154",
+    "name": "Набор надфилей (10 шт.)",
+    "category": "hand",
+    "categoryName": "Слесарный",
+    "location": "Кладовая 1, ячейка B-15",
+    "status": "available"
+  }
+]
