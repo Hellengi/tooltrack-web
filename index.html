@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оикава Дзиэни – портфолио</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="name" href="#">Оикава Д.</a>
+      <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="kicker">Магистрант ИПТИП РТУ МИРЭА, группа ЭФМО-01-26</p>
+        <h1>Разрабатываю веб-приложения и серверную часть</h1>
+        <p class="lead">Основной стек – Java и Spring Boot. Сейчас работаю над ToolTrack – системой учёта и выдачи инструмента на предприятии.</p>
+        <a class="btn" href="#projects">Смотреть проекты</a>
+      </div>
+      <img class="shot" src="tooltrack.png" alt="Главная страница ToolTrack">
+    </div>
+  </section>
+
+  <section id="about" class="wrap block">
+    <h2>Обо мне</h2>
+    <p>Учусь в магистратуре РТУ МИРЭА по программе «Индустриальное программирование», бакалавриат по программной инженерии окончен с отличием. С 2023 года выполняю заказы на фрилансе: сайты на React и JavaScript, Telegram-боты на Python.</p>
+  </section>
+
+  <section id="skills" class="wrap block">
+    <h2>Навыки</h2>
+    <ul class="tags">
+      <li>Java, Spring Boot</li><li>JavaScript</li><li>React</li><li>HTML и CSS</li><li>PostgreSQL</li>
+      <li>REST API</li><li>WebSocket</li><li>Python</li><li>Docker</li><li>Git</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="wrap block">
+    <h2>Проекты</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>ToolTrack</h3>
+        <p>Каталог инструмента, оформление выдачи и возврата, контроль просрочек и сроков поверки. HTML, CSS, JavaScript, сервер на Node.js.</p>
+        <span class="label">Семестровый проект, 2026</span>
+      </article>
+      <article class="card">
+        <h3>BioLab</h3>
+        <p>Симулятор эволюции микроорганизмов. Сервер на Java 21 и Spring Boot рассчитывает мир и передаёт его состояние в браузер по WebSocket, снимки хранятся в PostgreSQL.</p>
+        <span class="label">Выпускная работа, 2026</span>
+      </article>
+      <article class="card">
+        <h3>FlowerShop</h3>
+        <p>Интернет-магазин цветов с каталогом, корзиной, конструктором букетов и чатом с продавцом. Spring Boot, React, PostgreSQL, RabbitMQ, Docker.</p>
+        <span class="label">2024–2025</span>
+      </article>
+      <article class="card">
+        <h3>Clock Vision</h3>
+        <p>Определение времени по фотографии стрелочных часов методами классического компьютерного зрения. Python, OpenCV, NumPy.</p>
+        <span class="label">Личный проект, 2024–2025</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacts" class="wrap block">
+    <h2>Контакты</h2>
+    <form class="contact" onsubmit="event.preventDefault(); this.querySelector('.ok').hidden = false;">
+      <input type="text" placeholder="Ваше имя" required>
+      <input type="email" placeholder="Электронная почта" required>
+      <textarea rows="4" placeholder="Сообщение" required></textarea>
+      <button class="btn" type="submit">Отправить</button>
+      <p class="ok" hidden>Спасибо! Форма заполнена верно (сайт учебный, сообщение не отправляется).</p>
+    </form>
+    <p class="muted">Код проектов: <a href="https://github.com/hellengi">github.com/hellengi</a></p>
+  </section>
+
+  <footer class="foot"><div class="wrap">© 2026 Оикава Дзиэни</div></footer>
+</body>
+</html>
